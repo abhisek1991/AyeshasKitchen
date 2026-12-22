@@ -69,7 +69,7 @@ function Home() {
           <div className="hero-note"><span className="note-stars" aria-label="Five stars">★★★★★</span><span>Made fresh. Shared with love.</span></div>
         </Reveal>
         <Reveal className="hero-visual">
-          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1400&q=85" alt="A home cook preparing a fresh meal in a bright kitchen" />
+          <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1400&q=85" alt="A home cook preparing a fresh meal in a bright kitchen" fetchPriority="high" decoding="async" />
           <div className="image-caption"><span className="caption-icon">✳</span><span><b>Cook something lovely</b><small>Our kitchen to yours</small></span></div>
           <span className="hero-side-note">FRESH FROM OUR KITCHEN · 01</span>
         </Reveal>
@@ -84,15 +84,15 @@ function Home() {
       <section className="kits-section section-pad" id="kits">
         <Reveal className="section-heading"><div><p className="eyebrow">FRESH FROM OUR RASULGARH KITCHEN</p><h2>Find your new<br /><em>family favorite.</em></h2></div><a className="text-link desktop-link" href="#menu">See full menu <span aria-hidden="true">↗</span></a></Reveal>
         <div className="kit-grid">
-          <article className="kit-item reveal"><a className="kit-image" href="#kits"><img src={asset('biryani.jpg')} alt="Biryani served with lemon and fresh garnish" /><span className="kit-number">01</span></a><div className="kit-meta"><div><h3>Biryani</h3><p>Fragrant basmati rice with aromatic spices.</p></div></div></article>
-          <article className="kit-item reveal"><a className="kit-image" href="#kits"><img src={asset('paneer-butter-masala.jpg')} alt="Paneer butter masala with cream and fresh herbs" /><span className="kit-number">02</span></a><div className="kit-meta"><div><h3>Paneer Butter Masala</h3><p>Paneer in a rich, creamy tomato gravy.</p></div></div></article>
-          <article className="kit-item reveal"><a className="kit-image" href="#noodles"><img src={asset('chinese-noodles.jpg')} alt="Chinese-style stir-fried noodles with vegetables" /><span className="kit-number">03</span></a><div className="kit-meta"><div><h3>Chinese Noodles</h3><p>Wok-tossed noodles with crisp vegetables.</p></div></div></article>
+          <article className="kit-item reveal"><a className="kit-image" href="#kits"><img src={asset('biryani.jpg')} alt="Biryani served with lemon and fresh garnish" loading="lazy" decoding="async" /><span className="kit-number">01</span></a><div className="kit-meta"><div><h3>Biryani</h3><p>Fragrant basmati rice with aromatic spices.</p></div></div></article>
+          <article className="kit-item reveal"><a className="kit-image" href="#kits"><img src={asset('paneer-butter-masala.jpg')} alt="Paneer butter masala with cream and fresh herbs" loading="lazy" decoding="async" /><span className="kit-number">02</span></a><div className="kit-meta"><div><h3>Paneer Butter Masala</h3><p>Paneer in a rich, creamy tomato gravy.</p></div></div></article>
+          <article className="kit-item reveal"><a className="kit-image" href="#noodles"><img src={asset('chinese-noodles.jpg')} alt="Chinese-style stir-fried noodles with vegetables" loading="lazy" decoding="async" /><span className="kit-number">03</span></a><div className="kit-meta"><div><h3>Chinese Noodles</h3><p>Wok-tossed noodles with crisp vegetables.</p></div></div></article>
         </div>
         <a className="text-link mobile-link" href="#menu">See full menu <span aria-hidden="true">↗</span></a>
       </section>
 
       <section className="how-section section-pad">
-        <Reveal className="how-image"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=85" alt="Hands preparing fresh ingredients together" /></Reveal>
+        <Reveal className="how-image"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1200&q=85" alt="Hands preparing fresh ingredients together" loading="lazy" decoding="async" /></Reveal>
         <Reveal className="how-copy"><p className="eyebrow">A GOOD MEAL, THREE EASY STEPS</p><h2>From our kitchen<br />to <em>your table.</em></h2><ol className="steps"><li><span>01</span><div><h3>Pick what sounds good</h3><p>Browse our menu and choose your favorite dishes.</p></div></li><li><span>02</span><div><h3>Freshly prepared</h3><p>Our kitchen prepares your order with care.</p></div></li><li><span>03</span><div><h3>Make it a moment</h3><p>Enjoy comforting food from Ayesha's Kitchen.</p></div></li></ol><a className="button button-outline" href="#menu">View our menu <span aria-hidden="true">→</span></a></Reveal>
       </section>
 
@@ -105,9 +105,9 @@ function Home() {
 function Story() {
   return (
     <section id="story">
-      <section className="page-hero has-image"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1800&q=85" alt="A sunlit kitchen ready for cooking" /><Reveal className="page-hero-copy"><p className="eyebrow">A PLACE AT OUR TABLE</p><h1>Good food starts<br />with <em>feeling at home.</em></h1><p>We believe a home-cooked meal can turn an ordinary evening into something worth gathering for.</p></Reveal></section>
-      <section className="content-section section-pad"><div className="story-grid"><Reveal className="story-image"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=85" alt="Fresh produce and ingredients laid out for a meal" /></Reveal><Reveal className="story-copy"><p className="eyebrow">A NOTE FROM AYESHA</p><h2>Comfort is a<br /><em>recipe we share.</em></h2><p>Some of my favorite memories begin in the kitchen: sleeves rolled up, something simmering, and one more chair pulled up to the table.</p><p>I started Ayesha's Kitchen to bring that feeling to Rasulgarh. Our kitchen prepares comforting favorites, from biryani and curries to noodles and rolls, for a satisfying meal any day.</p><p>Every recipe is made to be welcoming, flexible, and worth passing around. That's our kind of good food.</p><a className="text-link" href="#menu">See what's cooking <span aria-hidden="true">→</span></a></Reveal></div></section>
-      <section className="value-band section-pad"><Reveal><span>01</span><h3>Fresh, always</h3><p>Ingredients chosen for flavor and delivered ready for your recipe.</p></Reveal><Reveal><span>02</span><h3>Made for real life</h3><p>Clear steps, helpful tips, and satisfying meals without the fuss.</p></Reveal><Reveal><span>03</span><h3>Better together</h3><p>Food that invites everyone to help, share, and come back for more.</p></Reveal></section>
+      <section className="page-hero has-image"><img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80" alt="A sunlit kitchen ready for cooking" loading="lazy" decoding="async" /><Reveal className="page-hero-copy"><p className="eyebrow">A PLACE AT OUR TABLE</p><h2>Good food starts<br />with <em>feeling at home.</em></h2><p>We believe a home-cooked meal can turn an ordinary evening into something worth gathering for.</p></Reveal></section>
+      <section className="content-section section-pad"><div className="story-grid"><Reveal className="story-image"><img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=80" alt="Fresh produce and ingredients laid out for a meal" loading="lazy" decoding="async" /></Reveal><Reveal className="story-copy"><p className="eyebrow">A NOTE FROM AYESHA</p><h2>Comfort is a<br /><em>recipe we share.</em></h2><p>Some of my favorite memories begin in the kitchen: sleeves rolled up, something simmering, and one more chair pulled up to the table.</p><p>I started Ayesha's Kitchen to bring that feeling to Rasulgarh. Our kitchen prepares comforting favorites, from biryani and curries to noodles and rolls, for a satisfying meal any day.</p><p>Every recipe is made to be welcoming, flexible, and worth passing around. That's our kind of good food.</p><a className="text-link" href="#menu">See what's cooking <span aria-hidden="true">→</span></a></Reveal></div></section>
+      <section className="value-band section-pad"><Reveal><span>01</span><h3>Fresh, always</h3><p>Freshly prepared dishes made with ingredients chosen for flavor.</p></Reveal><Reveal><span>02</span><h3>Made for real life</h3><p>A varied menu of familiar Indian and Chinese favorites.</p></Reveal><Reveal><span>03</span><h3>Better together</h3><p>Comforting meals to enjoy and share around the table.</p></Reveal></section>
       <Reveal className="closing-cta"><div><p className="eyebrow">COME ON IN</p><h2>There’s always room<br /><em>for one more.</em></h2></div><a className="button button-light" href="#contact">Say hello <span aria-hidden="true">→</span></a></Reveal>
     </section>
   )
@@ -125,11 +125,11 @@ const menuSections = [
 function Menu() {
   return (
     <section id="menu">
-      <section className="page-hero"><Reveal className="page-hero-copy"><p className="eyebrow">FRESH FOOD IN RASULGARH</p><h1>Good food,<br />right in <em>Bhubaneswar.</em></h1><p>Visit Ayesha's Kitchen for Indian and Chinese favorites, freshly prepared in Rasulgarh.</p></Reveal></section>
+      <section className="page-hero"><Reveal className="page-hero-copy"><p className="eyebrow">FRESH FOOD IN RASULGARH</p><h2>Good food,<br />right in <em>Bhubaneswar.</em></h2><p>Visit Ayesha's Kitchen for Indian and Chinese favorites, freshly prepared in Rasulgarh.</p></Reveal></section>
       <section className="content-section section-pad" id="kits">      <div className="menu-intro reveal"><div><p className="eyebrow">PICK YOUR KIND OF COMFORT</p><h2>On the menu.</h2></div><p>Craving biryani or Chinese food? Explore our Rasulgarh menu, with prices and portion options. We're near Bomikhal, Palasuni, Jharapada, Laxmisagar, Pandra and GGP Colony.</p></div>
         <div className="service-list">{menuSections.map((section) => (
           <article className="service-card reveal" id={section.id} key={section.id}>
-            <img src={section.image} alt={section.alt} />
+            <img src={section.image} alt={section.alt} loading="lazy" decoding="async" />
             <div className="service-card-body"><h3>{section.title}</h3><ul className="menu-items">{section.items.map(([name, price]) => <li key={name}><span>{name}</span><strong>{price}</strong></li>)}</ul></div>
           </article>
         ))}</div>
@@ -143,7 +143,7 @@ function Menu() {
 function Contact() {
   return (
     <section id="contact">
-      <section className="page-hero"><Reveal className="page-hero-copy"><p className="eyebrow">WE'RE RIGHT HERE IN RASULGARH</p><h1>Pull up a chair.<br /><em>Let's talk.</em></h1><p>Questions about our menu, ingredients, takeaway, or directions? Send a note to our kitchen.</p></Reveal></section>
+      <section className="page-hero"><Reveal className="page-hero-copy"><p className="eyebrow">WE'RE RIGHT HERE IN RASULGARH</p><h2>Pull up a chair.<br /><em>Let's talk.</em></h2><p>Questions about our menu, ingredients, takeaway, or directions? Send a note to our kitchen.</p></Reveal></section>
       <section className="content-section section-pad">
         <div className="contact-layout">
           <Reveal className="contact-details"><p className="eyebrow">GET IN TOUCH</p><h2>We'd love to<br /><em>hear from you.</em></h2><p>Our kitchen team can help with menu questions, ingredients, takeaway, and directions to Ayesha's Kitchen in Rasulgarh.</p><div className="contact-item"><span>PHONE</span><a href="tel:+919853334992">+91 9853334992</a></div><div className="contact-item"><span>EMAIL</span><a href="mailto:ayeshaskitchen1511@gmail.com">ayeshaskitchen1511@gmail.com</a></div><div className="contact-item"><span>BUSINESS HOURS</span><p>Monday–Saturday: 12:00 am–11:00 pm<br />Sunday: 12:00 pm–10:00 pm</p></div><div className="contact-item"><span>ADDRESS</span><p>PLOT NO-87, NUASAHI,<br />PALASUNI CANAL ROAD,<br />NEAR PALASUNI SATSANG TEMPLE,<br />RASULGARH, BHUBANESWAR, ODISHA</p></div></Reveal>
