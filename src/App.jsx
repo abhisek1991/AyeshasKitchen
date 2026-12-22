@@ -52,7 +52,7 @@ function Footer() {
       <a className="brand footer-brand" href="#home" aria-label="Ayesha's Kitchen home"><img className="brand-logo" src={asset('ayesha-logo-clean.png')} alt="Ayesha's Kitchen" /></a>
       <p>Comforting meals, made together.</p>
       <div className="footer-links"><a href="#story">Our story</a><a href="#menu">Meal kits</a><a href="#contact">Get in touch</a></div>
-      <small>© {new Date().getFullYear()} Ayesha's Kitchen</small>
+      <small>GST Legal Name: JYOTIRANJAN PATRA · © {new Date().getFullYear()} Ayesha's Kitchen</small>
     </footer>
   )
 }
